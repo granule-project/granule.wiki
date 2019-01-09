@@ -29,3 +29,11 @@ Alternative: download the [precompiled binary](https://github.com/Z3Prover/z3/re
     git clone https://github.com/granule-project/granule && cd granule && stack setup && stack install --test
 
 If all tests do not pass, please open an issue with details.
+
+# Troubleshooting
+
+If you have any problems building, this may be due to an outdated version of
+Stack; you can update Stack via `stack upgrade`.
+
+If this doesn't resolve the problem, please open an issue giving all relevant
+details.
