@@ -1,1 +1,1 @@
-Welcome to the gram-lang wiki!
+Please contribute to the Granule wiki!
