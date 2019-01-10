@@ -39,9 +39,9 @@ See https://docs.haskellstack.org/en/stable/install_and_upgrade/
 
 # 3. Granule
 
-### Mac OS X binary
+### Mac OS X
 
-There is a release binary for v0.7.1.0 here: https://github.com/granule-project/granule/releases/tag/0.7.1.0
+There is a [release binary for v0.7.1.0](https://github.com/granule-project/granule/releases/tag/0.7.1.0)
 
 ### From source
 
