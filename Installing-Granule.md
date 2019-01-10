@@ -1,6 +1,6 @@
-To install Granule you need three components: Z3, Stack, and Granule itself:
+To install Granule you need three components: Z3, Stack, and Granule itself. 
 
-# Z3
+# 1. Z3
 
 #### MacOS
 
@@ -22,7 +22,9 @@ Recommended: install Z3 via your package manager of choice.
 
 Alternative: download the [precompiled binary](https://github.com/Z3Prover/z3/releases) and put it on your path.
 
-# Stack
+# 2. Stack
+
+If you are using Mac OS X, you may be able to skip this step and use the binary release (https://github.com/granule-project/granule/releases/tag/0.7.1.0).
 
 Stack can manage all the Haskell-related build dependencies for you automatically, with sandboxing.
 
@@ -35,7 +37,15 @@ Stack can manage all the Haskell-related build dependencies for you automaticall
 
 See https://docs.haskellstack.org/en/stable/install_and_upgrade/
 
-# Granule
+# 3. Granule
+
+### Mac OS X binary
+
+There is a release binary for v0.7.1.0 here: https://github.com/granule-project/granule/releases/tag/0.7.1.0
+
+### From source
+
+To build the Granule frontend `gr` and the interactive mode `grin` just run:
 
     git clone https://github.com/granule-project/granule && cd granule && stack setup && stack install --test
 
