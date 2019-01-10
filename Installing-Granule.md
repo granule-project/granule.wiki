@@ -2,7 +2,7 @@ To install Granule you need three components: Z3, Stack, and Granule itself:
 
 # Z3
 
-### MacOS
+#### MacOS
 
 Recommended: use `homebrew`.
 
@@ -16,7 +16,7 @@ Alternative: download the [precompiled binary](https://github.com/Z3Prover/z3/re
 
     mv ~/Downloads/z3/bin/z3 /usr/local/bin/z3
 
-### Linux and Windows
+#### Linux and Windows
 
 Recommended: install Z3 via your package manager of choice.
 
@@ -24,11 +24,12 @@ Alternative: download the [precompiled binary](https://github.com/Z3Prover/z3/re
 
 # Stack
 
-### Linux, Mac OS X
+#### Linux, Mac OS X
 
     curl -sSL https://get.haskellstack.org/ | sh
 
-### Windows
+
+#### Windows
 
 See https://docs.haskellstack.org/en/stable/install_and_upgrade/
 
