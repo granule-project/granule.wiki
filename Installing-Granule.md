@@ -16,7 +16,7 @@ Alternative: download the [precompiled binary](https://github.com/Z3Prover/z3/re
 
     mv ~/Downloads/z3/bin/z3 /usr/local/bin/z3
 
-### Linux
+### Linux and Windows
 
 Recommended: install Z3 via your package manager of choice.
 
