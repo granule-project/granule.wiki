@@ -24,7 +24,13 @@ Alternative: download the [precompiled binary](https://github.com/Z3Prover/z3/re
 
 # Stack
 
+### Linux, Mac OS X
+
     curl -sSL https://get.haskellstack.org/ | sh
+
+### Windows
+
+See https://docs.haskellstack.org/en/stable/install_and_upgrade/
 
 # Granule
 
