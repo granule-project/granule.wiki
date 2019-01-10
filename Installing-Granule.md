@@ -1,3 +1,5 @@
+To install Granule you need three components: Z3, Stack, and Granule itself:
+
 # Z3
 
 ## MacOS
