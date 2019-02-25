@@ -1,6 +1,6 @@
-To install Granule you need three components: Z3, Stack, and Granule itself. 
+# Z3
 
-# 1. Z3
+Granule needs the Z3 SMT solver for discharging verification conditions.
 
 #### MacOS
 
@@ -22,13 +22,17 @@ Recommended: install Z3 via your package manager of choice.
 
 Alternative: download the [precompiled binary](https://github.com/Z3Prover/z3/releases) and put it on your path.
 
-# 2. Stack
+# Granule Binary Release
 
-If you are using Mac OS X, you may be able to skip this step and use the binary release (https://github.com/granule-project/granule/releases/tag/0.7.1.0).
+Currently we have [binary releases](https://github.com/granule-project/granule/releases/tag/0.7.1.0) only for MacOS.
+
+# Build Granule From Source
+
+## Haskell Stack
 
 Stack can manage all the Haskell-related build dependencies for you automatically, with sandboxing.
 
-#### Linux and Mac OS X
+#### Linux and MacOS
 
     curl -sSL https://get.haskellstack.org/ | sh
 
@@ -37,13 +41,7 @@ Stack can manage all the Haskell-related build dependencies for you automaticall
 
 See https://docs.haskellstack.org/en/stable/install_and_upgrade/
 
-# 3. Granule
-
-### Mac OS X
-
-There is a [release binary for v0.7.1.0](https://github.com/granule-project/granule/releases/tag/0.7.1.0)
-
-### From source
+## Get Granule
 
 To build the Granule frontend `gr` and the interactive mode `grin` just run:
 
