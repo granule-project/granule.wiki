@@ -24,7 +24,7 @@ Alternative: download the [precompiled binary](https://github.com/Z3Prover/z3/re
 
 # Granule Binary Release
 
-Currently we have [binary releases](https://github.com/granule-project/granule/releases/tag/0.7.1.0) only for MacOS.
+Currently we have [binary releases](https://github.com/granule-project/granule/releases/tag/v0.7.7.0) only for MacOS.
 
 # Build Granule From Source
 
