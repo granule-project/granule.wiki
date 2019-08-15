@@ -43,11 +43,9 @@ See https://docs.haskellstack.org/en/stable/install_and_upgrade/
 
 ## Get Granule
 
-To build the Granule frontend `gr` and the interactive mode `grin` just run:
+To build the Granule frontend `gr` and the interactive mode `grepl` just run:
 
-    git clone https://github.com/granule-project/granule && cd granule && stack setup && stack install --test
-
-If all tests do not pass, please open an issue with details.
+    git clone https://github.com/granule-project/granule && cd granule && stack setup && stack install :gr && stack install :grepl
 
 # Troubleshooting
 
